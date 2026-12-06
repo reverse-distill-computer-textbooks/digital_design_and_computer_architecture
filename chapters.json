@@ -1,0 +1,42 @@
+[
+  {
+    "title": "1. From Zero to One",
+    "file": "chapters/1-from-zero-to-one.md"
+  },
+  {
+    "title": "2. Combinational Logic Design",
+    "file": "chapters/2-combinational-logic-design.md"
+  },
+  {
+    "title": "3. Sequential Logic Design",
+    "file": "chapters/3-sequential-logic-design.md"
+  },
+  {
+    "title": "4. Hardware Description Languages",
+    "file": "chapters/4-hardware-description-languages.md"
+  },
+  {
+    "title": "5. Digital Building Blocks",
+    "file": "chapters/5-digital-building-blocks.md"
+  },
+  {
+    "title": "6. Architecture",
+    "file": "chapters/6-architecture.md"
+  },
+  {
+    "title": "7. Microarchitecture",
+    "file": "chapters/7-microarchitecture.md"
+  },
+  {
+    "title": "8. Memory Systems",
+    "file": "chapters/8-memory-systems.md"
+  },
+  {
+    "title": "Appendix A: Digital System Implementation",
+    "file": "chapters/a-digital-system-implementation.md"
+  },
+  {
+    "title": "Appendix B: MIPS Instructions",
+    "file": "chapters/b-mips-instructions.md"
+  }
+]
